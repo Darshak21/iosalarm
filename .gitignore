@@ -1,0 +1,12 @@
+# Xcode and Swift build output
+.DS_Store
+DerivedData/
+build/
+.build/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.xcarchive
+*.mobileprovision
+*.p12
+*.pem

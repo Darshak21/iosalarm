@@ -1,0 +1,648 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = 1;
+	"classes" = {};
+	"objectVersion" = 56;
+	"objects" = {
+		"01DA888826B1446D874C43FF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "AlarmEditor.swift";
+			"sourceTree" = "<group>";
+		};
+		"D7A7E15377C64FD0BBE30A3A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "AlarmHome.swift";
+			"sourceTree" = "<group>";
+		};
+		"D4D847C59E5D45219B0C1534" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "AlarmRecord.swift";
+			"sourceTree" = "<group>";
+		};
+		"F11131793AD4442A94B79C7D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "AlarmStore.swift";
+			"sourceTree" = "<group>";
+		};
+		"46ED48ED27D64CFDAE260F6D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "DaybreakApp.swift";
+			"sourceTree" = "<group>";
+		};
+		"7854B333D3E7423D8F5B0DEF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "SettingsSheet.swift";
+			"sourceTree" = "<group>";
+		};
+		"25ABF53783E341A8880B072C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Theme.swift";
+			"sourceTree" = "<group>";
+		};
+		"5B6147DC0F2F41249959C2D8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"path" = "Assets.xcassets";
+			"sourceTree" = "<group>";
+		};
+		"44EEB24286D0418298FF80B3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"B4FCC683CC9E489A98EF4F14" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xml";
+			"path" = "PrivacyInfo.xcprivacy";
+			"sourceTree" = "<group>";
+		};
+		"39227731E53942B49AC0FD08" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "AlarmIntents.swift";
+			"sourceTree" = "<group>";
+		};
+		"C5CAFDDCB8A848258E9835BA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "AlarmMetadata.swift";
+			"sourceTree" = "<group>";
+		};
+		"D5DB82F7DA404F67BEC9ABD2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "DaybreakWidget.swift";
+			"sourceTree" = "<group>";
+		};
+		"78BFB8051AD8492E956A866F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"BDC363D5268141729200D1E7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "AlarmRecordTests.swift";
+			"sourceTree" = "<group>";
+		};
+		"2E85A4B373BB42D28F023B9F" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"01DA888826B1446D874C43FF",
+				"D7A7E15377C64FD0BBE30A3A",
+				"D4D847C59E5D45219B0C1534",
+				"F11131793AD4442A94B79C7D",
+				"46ED48ED27D64CFDAE260F6D",
+				"7854B333D3E7423D8F5B0DEF",
+				"25ABF53783E341A8880B072C",
+				"5B6147DC0F2F41249959C2D8",
+				"44EEB24286D0418298FF80B3",
+				"B4FCC683CC9E489A98EF4F14",
+			);
+			"sourceTree" = "<group>";
+			"path" = "Daybreak";
+		};
+		"D3F1DE976F434D4CBD232663" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"39227731E53942B49AC0FD08",
+				"C5CAFDDCB8A848258E9835BA",
+			);
+			"sourceTree" = "<group>";
+			"path" = "Shared";
+		};
+		"D480760C06524211AB056C2E" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"D5DB82F7DA404F67BEC9ABD2",
+				"78BFB8051AD8492E956A866F",
+			);
+			"sourceTree" = "<group>";
+			"path" = "DaybreakWidget";
+		};
+		"A29C1CC58089461591DE5C26" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"BDC363D5268141729200D1E7",
+			);
+			"sourceTree" = "<group>";
+			"path" = "Tests";
+		};
+		"80C70E0FA5CA406FA32B410C" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = 0;
+			"path" = "Daybreak.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"8637CD0230F846E7A6DFAF58" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.app-extension";
+			"includeInIndex" = 0;
+			"path" = "DaybreakWidget.appex";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"1FD35A957BDE4D2EBDAABCB9" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.cfbundle";
+			"includeInIndex" = 0;
+			"path" = "DaybreakTests.xctest";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"D93917796AB4424CBE4684E6" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"80C70E0FA5CA406FA32B410C",
+				"8637CD0230F846E7A6DFAF58",
+				"1FD35A957BDE4D2EBDAABCB9",
+			);
+			"sourceTree" = "<group>";
+			"name" = "Products";
+		};
+		"2B3AD5A5FFAA48619C7CEEEF" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"2E85A4B373BB42D28F023B9F",
+				"D3F1DE976F434D4CBD232663",
+				"D480760C06524211AB056C2E",
+				"A29C1CC58089461591DE5C26",
+				"D93917796AB4424CBE4684E6",
+			);
+			"sourceTree" = "<group>";
+		};
+		"200045C9602447A3B6A6CBA0" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "5.0";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"ENABLE_TESTABILITY" = "YES";
+				"ONLY_ACTIVE_ARCH" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"5852CA221F6C45AFBA9713A8" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "5.0";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"GCC_OPTIMIZATION_LEVEL" = "s";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "";
+				"ENABLE_TESTABILITY" = "NO";
+				"ONLY_ACTIVE_ARCH" = "NO";
+			};
+			"name" = "Release";
+		};
+		"3F5DD7023866404B90483459" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"200045C9602447A3B6A6CBA0",
+				"5852CA221F6C45AFBA9713A8",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"D672F3871D894740B1EF52BC" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.techmates.daybreak";
+				"INFOPLIST_FILE" = "Daybreak/Info.plist";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"ENABLE_PREVIEWS" = "YES";
+				"SKIP_INSTALL" = "NO";
+			};
+			"name" = "Debug";
+		};
+		"3FE72DAE82134943A7EFADF0" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.techmates.daybreak";
+				"INFOPLIST_FILE" = "Daybreak/Info.plist";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"ENABLE_PREVIEWS" = "YES";
+				"SKIP_INSTALL" = "NO";
+			};
+			"name" = "Release";
+		};
+		"6D4072D41A4A44678C0576C1" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"D672F3871D894740B1EF52BC",
+				"3FE72DAE82134943A7EFADF0",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"8F50E065F9214AA5AA1219D2" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.techmates.daybreak.widget";
+				"INFOPLIST_FILE" = "DaybreakWidget/Info.plist";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"SKIP_INSTALL" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"232EAAEEF58F41BBAEB2102A" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.techmates.daybreak.widget";
+				"INFOPLIST_FILE" = "DaybreakWidget/Info.plist";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"SKIP_INSTALL" = "YES";
+			};
+			"name" = "Release";
+		};
+		"06F0E54E216948D68D771B86" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"8F50E065F9214AA5AA1219D2",
+				"232EAAEEF58F41BBAEB2102A",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"5E3B100E85E94F9C80431818" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.techmates.daybreak.tests";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Daybreak.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Daybreak";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"SKIP_INSTALL" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"05EA68D636B241E5923606DC" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.techmates.daybreak.tests";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Daybreak.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Daybreak";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"SKIP_INSTALL" = "YES";
+			};
+			"name" = "Release";
+		};
+		"8780C6850B9B43D9AD463F4F" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"5E3B100E85E94F9C80431818",
+				"05EA68D636B241E5923606DC",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"268178FA672F49B8AEA70577" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D5DB82F7DA404F67BEC9ABD2";
+		};
+		"73A8950654DC4A5193637B60" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "39227731E53942B49AC0FD08";
+		};
+		"2BCB4C42EF2E429FA3BAEFF5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C5CAFDDCB8A848258E9835BA";
+		};
+		"632C7537F6B444889925A1D7" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"268178FA672F49B8AEA70577",
+				"73A8950654DC4A5193637B60",
+				"2BCB4C42EF2E429FA3BAEFF5",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"F393635A71684D8F91C79900" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"0755ECB4A744452DB5874669" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"A5D4F56E90594792A711077C" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "06F0E54E216948D68D771B86";
+			"buildPhases" = (
+				"632C7537F6B444889925A1D7",
+				"F393635A71684D8F91C79900",
+				"0755ECB4A744452DB5874669",
+			);
+			"buildRules" = ();
+			"dependencies" = ();
+			"name" = "DaybreakWidget";
+			"productName" = "DaybreakWidget";
+			"productReference" = "8637CD0230F846E7A6DFAF58";
+			"productType" = "com.apple.product-type.app-extension";
+		};
+		"C7EFEA736E144660A13266D8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "8637CD0230F846E7A6DFAF58";
+			"settings" = {
+				"ATTRIBUTES" = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		"5F6C1297D4E94CB08EEB367C" = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"C7EFEA736E144660A13266D8",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+			"dstPath" = "";
+			"dstSubfolderSpec" = 13;
+			"name" = "Embed App Extensions";
+		};
+		"7681DF78F0974680A4F6F923" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "01DA888826B1446D874C43FF";
+		};
+		"C7115E9AADD24A51A44A866F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D7A7E15377C64FD0BBE30A3A";
+		};
+		"D719F0CFA833413AB0316D99" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D4D847C59E5D45219B0C1534";
+		};
+		"63776B979C4E412B9349A6A9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F11131793AD4442A94B79C7D";
+		};
+		"9250039D88684E6DAF382FDF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "46ED48ED27D64CFDAE260F6D";
+		};
+		"CBDE4AEAC00A44399879E98D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "7854B333D3E7423D8F5B0DEF";
+		};
+		"690570E36FB648D7AC926248" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "25ABF53783E341A8880B072C";
+		};
+		"C50AB9E896B6409C9C58E28F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "39227731E53942B49AC0FD08";
+		};
+		"1E16F1BD5F504D56A1062893" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C5CAFDDCB8A848258E9835BA";
+		};
+		"3273BEB5261548A7A7210723" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"7681DF78F0974680A4F6F923",
+				"C7115E9AADD24A51A44A866F",
+				"D719F0CFA833413AB0316D99",
+				"63776B979C4E412B9349A6A9",
+				"9250039D88684E6DAF382FDF",
+				"CBDE4AEAC00A44399879E98D",
+				"690570E36FB648D7AC926248",
+				"C50AB9E896B6409C9C58E28F",
+				"1E16F1BD5F504D56A1062893",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"F55E8648E4AA431CBA37925F" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"0542820A67B648FBBFC578AD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5B6147DC0F2F41249959C2D8";
+		};
+		"B35EB239DF5D466CBCDAB17B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "B4FCC683CC9E489A98EF4F14";
+		};
+		"445E6BD98E3B4B8C8FD82BB4" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"0542820A67B648FBBFC578AD",
+				"B35EB239DF5D466CBCDAB17B",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"D8BCB5CC42E644DF8765FB13" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "6D4072D41A4A44678C0576C1";
+			"buildPhases" = (
+				"3273BEB5261548A7A7210723",
+				"F55E8648E4AA431CBA37925F",
+				"445E6BD98E3B4B8C8FD82BB4",
+				"5F6C1297D4E94CB08EEB367C",
+			);
+			"buildRules" = ();
+			"dependencies" = (
+				"9216C5F34E8142FD85CB9F1E",
+			);
+			"name" = "Daybreak";
+			"productName" = "Daybreak";
+			"productReference" = "80C70E0FA5CA406FA32B410C";
+			"productType" = "com.apple.product-type.application";
+		};
+		"5823EAA414FC430EAB058E4E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "BDC363D5268141729200D1E7";
+		};
+		"D14498699C3349ABBA791C25" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"5823EAA414FC430EAB058E4E",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"EC9D77C683F74F63A606FAB1" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"45A626F5101D49B1BDE2996C" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"0053D364AE2D441F93F03296" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "8780C6850B9B43D9AD463F4F";
+			"buildPhases" = (
+				"D14498699C3349ABBA791C25",
+				"EC9D77C683F74F63A606FAB1",
+				"45A626F5101D49B1BDE2996C",
+			);
+			"buildRules" = ();
+			"dependencies" = (
+				"417E96E786E44C01A3D14F60",
+			);
+			"name" = "DaybreakTests";
+			"productName" = "DaybreakTests";
+			"productReference" = "1FD35A957BDE4D2EBDAABCB9";
+			"productType" = "com.apple.product-type.bundle.unit-test";
+		};
+		"C36106EF02C24FA789A384B5" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"LastSwiftUpdateCheck" = "2600";
+				"LastUpgradeCheck" = "2600";
+				"BuildIndependentTargetsInParallel" = "YES";
+				"TargetAttributes" = {
+					"D8BCB5CC42E644DF8765FB13" = {
+						"CreatedOnToolsVersion" = "26.0";
+					};
+					"A5D4F56E90594792A711077C" = {
+						"CreatedOnToolsVersion" = "26.0";
+					};
+					"0053D364AE2D441F93F03296" = {
+						"CreatedOnToolsVersion" = "26.0";
+						"TestTargetID" = "D8BCB5CC42E644DF8765FB13";
+					};
+				};
+			};
+			"buildConfigurationList" = "3F5DD7023866404B90483459";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = 0;
+			"knownRegions" = (
+				"en",
+				"Base",
+			);
+			"mainGroup" = "2B3AD5A5FFAA48619C7CEEEF";
+			"productRefGroup" = "D93917796AB4424CBE4684E6";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"D8BCB5CC42E644DF8765FB13",
+				"A5D4F56E90594792A711077C",
+				"0053D364AE2D441F93F03296",
+			);
+		};
+		"57123A289A9643A4BD7B162D" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "C36106EF02C24FA789A384B5";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "A5D4F56E90594792A711077C";
+			"remoteInfo" = "DaybreakWidget";
+		};
+		"9216C5F34E8142FD85CB9F1E" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "A5D4F56E90594792A711077C";
+			"targetProxy" = "57123A289A9643A4BD7B162D";
+		};
+		"9F14B0A178894C59B92C508C" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "C36106EF02C24FA789A384B5";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "D8BCB5CC42E644DF8765FB13";
+			"remoteInfo" = "Daybreak";
+		};
+		"417E96E786E44C01A3D14F60" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "D8BCB5CC42E644DF8765FB13";
+			"targetProxy" = "9F14B0A178894C59B92C508C";
+		};
+	};
+	"rootObject" = "C36106EF02C24FA789A384B5";
+}
